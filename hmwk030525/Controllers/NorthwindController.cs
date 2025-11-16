@@ -20,6 +20,7 @@ namespace hmwk030525.Controllers
             NorthwindManager mng = new NorthwindManager(Properties.Settings.Default.ConStr);
             SearchResultsViewModel vm = new SearchResultsViewModel
             {
+               
                 Products = mng.GetProductsByUnitsInStock(min, max),
                 Min = min,
                 Max = max
